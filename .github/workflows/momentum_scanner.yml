@@ -1,9 +1,9 @@
 name: NSE Momentum Scanner
 
 on:
-  schedule:
-    - cron: '40 17 * * 1-5'     # 19:40 in the specified timezone
-      timezone: 'Asia/Kolkata'   # IST
+#  schedule:
+#    - cron: '40 17 * * 1-5'     # 19:40 in the specified timezone
+#      timezone: 'Asia/Kolkata'   # IST
 
 #    - cron: '10 10 * *  1-5'  # 7:40 PM IST
   workflow_dispatch:
